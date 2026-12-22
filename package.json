@@ -1,0 +1,21 @@
+{
+  "name": "last-light",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Last-one-standing AR laser tag for 2-4 phones, in the browser",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "node scripts/compress.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/mona-sans": "^5.3.1",
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  }
+}
